@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #080810;
+  color: #e8e8e0;
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: #c9a84c30;
+}
+
+textarea:focus {
+  outline: none;
+}
+
+/* Scrollbar — thin dark track, gold thumb */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0b16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9a84c40;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a84c70;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c9a84c40 #0b0b16;
+}
